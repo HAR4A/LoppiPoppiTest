@@ -1,0 +1,8 @@
+{
+  "name": "ApplicationContracts",
+  "references": [
+    "BusinessLogic",
+    "UniTask",
+    "Zenject"
+  ]
+}

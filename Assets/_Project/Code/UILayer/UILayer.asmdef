@@ -1,0 +1,10 @@
+{
+  "name": "UILayer",
+  "references": [
+    "BusinessLogic",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UniTask",
+    "Zenject"
+  ]
+}

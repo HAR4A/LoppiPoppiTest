@@ -1,0 +1,9 @@
+{
+  "name": "MessagesBoxLogic",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UniTask",
+    "Zenject"
+  ]
+}

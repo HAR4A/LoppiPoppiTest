@@ -1,0 +1,11 @@
+{
+  "name": "ApplicationLogic",
+  "references": [
+    "BusinessLogic",
+    "ApplicationContracts",
+    "MessagesBoxLogic",
+    "UILayer",
+    "UniTask",
+    "Zenject"
+  ]
+}

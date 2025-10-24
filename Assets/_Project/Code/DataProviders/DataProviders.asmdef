@@ -1,0 +1,16 @@
+{
+  "name": "DataProviders",
+  "references": [
+    "BusinessLogic",
+    "UniTask",
+    "ApplicationContracts",
+    "Zenject"
+  ],
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}
