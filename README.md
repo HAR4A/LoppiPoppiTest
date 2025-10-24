@@ -42,7 +42,7 @@
 - Newtonsoft.Json (Json.NET) – JSON serialization and deserialization
 
 
-## Screenshots
+## Скриншоты
 
 <img width="1572" height="879" alt="image" src="https://github.com/user-attachments/assets/ff934099-b96c-431c-9d7b-2a4c05b826ef" />
 <img width="410" height="877" alt="image" src="https://github.com/user-attachments/assets/10bed0d8-8dd1-4d82-99f7-81eb0f73e606" />
